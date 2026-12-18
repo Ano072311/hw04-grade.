@@ -1,4 +1,5 @@
-PS C:\Users\User\Desktop\10x-js\hw-04-grade> node grade.js
+```text
+ PS C:\Users\User\Desktop\10x-js\hw-04-grade> node grade.js
 შესანიშნავი შედეგია
 ქულა: 100 | შეფასება: A | სტატუსი: passed
 
@@ -18,7 +19,8 @@ PS C:\Users\User\Desktop\10x-js\hw-04-grade> node grade.js
 შესანიშნავი შედეგია
 
 ქულა: 91 | შეფასება: A | სტატუსი: passed
-PS C:\Users\User\Desktop\10x-js\hw-04-grade> 
+PS C:\Users\User\Desktop\10x-js\hw-04-grade>
+```
 
 ## ტესტირების შედეგების ცხრილი
 
